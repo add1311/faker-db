@@ -1,0 +1,11 @@
+# Ignore a specific file
+secret_token.txt
+
+# Ignore an entire folder and all its contents (add a trailing slash)
+node_modules/
+bin/
+
+# Ignore all files matching an extension (using wildcards)
+*.log
+*.tmp
+*.env
